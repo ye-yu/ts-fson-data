@@ -1,0 +1,44 @@
+{
+  "name": "fson-data",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./parse": {
+      "import": "./dist/parse.js",
+      "types": "./dist/parse.d.ts"
+    },
+    "./stringify": {
+      "import": "./dist/stringify.js",
+      "types": "./dist/stringify.d.ts"
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "tsgo -p tsconfig.build.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ye-yu/ts-fson-data.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ye-yu/ts-fson-data/issues"
+  },
+  "homepage": "https://github.com/ye-yu/ts-fson-data#readme",
+  "devDependencies": {
+    "@types/node": "^22.19.19",
+    "@typescript/native-preview": "^7.0.0-dev.20260511.1"
+  }
+}
